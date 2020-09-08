@@ -17,3 +17,17 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * Limitations and potential enhancements
 * Release Notes
 * Versions
+
+# Introduction
+# In what situation should you install this extension?
+# CAST AIP versions compatibility
+# Supported DBMS servers
+# Configuration instructions
+# Operation instructions
+# Analysis processing
+# Checks to be performed upon analysis
+# What results can you expect?
+# Known issues
+# Limitations and potential enhancements
+# Release Notes
+# Versions
