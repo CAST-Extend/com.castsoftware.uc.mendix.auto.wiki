@@ -18,19 +18,19 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * Release Notes
 * Versions
 
-# Introduction
-# In what situation should you install this extension?
-# CAST AIP versions compatibility
-# Supported DBMS servers
-# Configuration instructions
-# Operation instructions
-# Analysis processing
-# Checks to be performed upon analysis
-# What results can you expect?
-# Known issues
-# Limitations and potential enhancements
+## Introduction
+## In what situation should you install this extension?
+## CAST AIP versions compatibility
+## Supported DBMS servers
+## Configuration instructions
+## Operation instructions
+## Analysis processing
+## Checks to be performed upon analysis
+## What results can you expect?
+## Known issues
+## Limitations and potential enhancements
 As this is customer specific rules, artifacts; based on input Transaction XML file all the artifacts & rules will be fired.
 
-# Release Notes
-# Versions
+## Release Notes
+## Versions
 0.0.1 - Initial version
