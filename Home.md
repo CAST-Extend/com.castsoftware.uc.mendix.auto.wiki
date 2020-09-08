@@ -19,9 +19,18 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * Versions
 
 ## Introduction
+The automatic object, rule extension creates based on Transaction XML file which should follow some standard format of XML tree structure. As a result artifacts defined in input XML file based on that artifacts, violation will be shown in dashboard.
+
 ## In what situation should you install this extension?
-## CAST AIP versions compatibility
+This is built based customer requirement as CAST integration with them.
+
+## AIP Console compatibility
+This extension has been tested with AIP Console 1.14.x and above, and AIP 8.3.6 and above.
+
 ## Supported DBMS servers
+This extension is compatible with the following DBMS servers (hosting the triplet):
+
+
 ## Configuration instructions
 ## Operation instructions
 ## Analysis processing
