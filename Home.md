@@ -9,7 +9,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * CAST AIP versions compatibility
 * Supported DBMS servers
 * Configuration instructions
-* Operation instructions
+* Download, installation and configuration instructions
 * Analysis processing
 * Checks to be performed upon analysis
 * What results can you expect?
@@ -31,7 +31,9 @@ This extension has been tested with AIP Console 1.14.x and above, and AIP 8.3.6 
 This extension is compatible with the following DBMS servers (hosting the triplet):
 
 
-## Configuration instructions
+## Download, installation and configuration instructions
+Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. 
+
 ## Operation instructions
 ## Analysis processing
 ## Checks to be performed upon analysis
