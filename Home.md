@@ -47,35 +47,6 @@ Follow the instructions available at https://doc.castsoftware.com/display/EXTEND
 ## Checks to be performed upon analysis
 ## What results can you expect?
 Objects
-<h2>6.1 Objects</h2>
-    <table class="wrapped">
-      <tbody>
-        <tr>
-          <th>Icon</th>
-          <th>Description</th>
-        </tr>
-        <tr>
-          <td colspan="1">
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:37:11.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td colspan="1">ColdFusion Component</td>
-        </tr>
-        <tr>
-          <td>
-            <div class="content-wrapper">
-              <ac:image ac:thumbnail="true" ac:width="32">
-                <ri:attachment ri:filename="image2015-10-12 17:45:42.png"/>
-              </ac:image>
-            </div>
-          </td>
-          <td>
-            <p>ColdFusion Function</p>
-          </td>
-        </tr>
 
 ![](https://user-images.githubusercontent.com/17064023/92729534-1a482f80-f390-11ea-820a-2ace22ea04c8.jpg)
 ![Objects](https://user-images.githubusercontent.com/17064023/92729534-1a482f80-f390-11ea-820a-2ace22ea04c8.jpg)
