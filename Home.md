@@ -58,6 +58,11 @@ Engineering dashboard - Object browser
 
 ![Object browser](https://user-images.githubusercontent.com/17064023/92743768-7619b500-f39e-11ea-8844-231538ea042d.jpg)
 
+
+Enlighten view:
+
+![Enlighten](https://user-images.githubusercontent.com/17064023/92745103-af9ef000-f39f-11ea-807f-f79794d4f9b6.jpg)
+
 ## Known issues
 ## Limitations and potential enhancements
 As this is customer specific rules, artifacts; based on input Transaction XML file all the artifacts & rules will be fired.
