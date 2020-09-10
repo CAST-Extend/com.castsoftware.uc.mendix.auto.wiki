@@ -27,8 +27,16 @@ This is built based customer requirement as CAST integration with them.
 ## AIP Console compatibility
 This extension has been tested with AIP Console 1.14.x and above, and AIP 8.3.6 and above.
 
+
+<a name="SupportedDBMS"></a>
 ## Supported DBMS servers
 This extension is compatible with the following DBMS servers (hosting the triplet):
+
+ 
+
+| CAST AIP release       | CSS 2.0 or 3.0 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |   
 
 
 ## Download, installation and configuration instructions
