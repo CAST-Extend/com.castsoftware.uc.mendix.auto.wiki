@@ -47,6 +47,7 @@ Follow the instructions available at https://doc.castsoftware.com/display/EXTEND
 ## Checks to be performed upon analysis
 ## What results can you expect?
 <h4>a) Objects</h4>
+![](https://user-images.githubusercontent.com/17064023/92729534-1a482f80-f390-11ea-820a-2ace22ea04c8.jpg)
 ![Objects](https://user-images.githubusercontent.com/17064023/92729534-1a482f80-f390-11ea-820a-2ace22ea04c8.jpg)
 
 ## Known issues
