@@ -50,9 +50,10 @@ Follow the instructions available at https://doc.castsoftware.com/display/EXTEND
 
 <br>
 
-Link : Parent child 
+Link : Parent child - Call link
 
 ![Call link](https://user-images.githubusercontent.com/17064023/92734904-92b1ef00-f396-11ea-82cc-75e6be0f0e4e.jpg)
+![Call link](https://user-images.githubusercontent.com/17064023/92735213-dad11180-f396-11ea-94c2-8f9bc380eb8c.jpg)
 
 ## Known issues
 ## Limitations and potential enhancements
