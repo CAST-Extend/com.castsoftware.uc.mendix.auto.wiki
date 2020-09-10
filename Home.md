@@ -118,7 +118,6 @@ Follow the instructions available at https://doc.castsoftware.com/display/EXTEND
       </tbody>
     </table>
     <p> </p>
-![Objects](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.mendix.auto/master/Objects.png)
 
 
 ## Known issues
