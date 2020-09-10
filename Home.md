@@ -46,6 +46,7 @@ Follow the instructions available at https://doc.castsoftware.com/display/EXTEND
 ## Analysis processing
 ## Checks to be performed upon analysis
 ## What results can you expect?
+Objects
 <h2>6.1 Objects</h2>
     <table class="wrapped">
       <tbody>
