@@ -41,6 +41,9 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
 ## Download, installation and configuration instructions
 Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. 
+Create Analysis unit
+
+![AU](https://user-images.githubusercontent.com/17064023/92746789-32747a80-f3a1-11ea-9ac0-2faf00a946b3.jpg)
 
 ## Operation instructions
 ## Analysis processing
