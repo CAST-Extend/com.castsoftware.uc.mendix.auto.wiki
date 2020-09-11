@@ -48,6 +48,11 @@ Create Analysis unit. As per operation instrructions
 ![AU](https://user-images.githubusercontent.com/17064023/92746789-32747a80-f3a1-11ea-9ac0-2faf00a946b3.jpg)
 
 ## Analysis processing
+As for any analysis, the following checks must be performed in order to ensure correct results:
+
+* Check the logs described below:
+Application Extension log : this log is stored in LISA folder.
+
 ## Checks to be performed upon analysis
 ## What results can you expect?
 ![Objects](https://user-images.githubusercontent.com/17064023/92729534-1a482f80-f390-11ea-820a-2ace22ea04c8.jpg)
