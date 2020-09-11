@@ -45,6 +45,8 @@ Create Analysis unit. As per operation instrructions
 
 ## Operation instructions
 
+![Console_AU](https://user-images.githubusercontent.com/17064023/92860966-853c4980-f416-11ea-92f7-571d5ea89c19.jpg)
+
 ![AU](https://user-images.githubusercontent.com/17064023/92746789-32747a80-f3a1-11ea-9ac0-2faf00a946b3.jpg)
 
 ## Analysis processing
