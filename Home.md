@@ -80,9 +80,11 @@ Custom Rules
 
 
 ## Known issues
+None
+
 ## Limitations and potential enhancements
-As this is customer specific rules, artifacts; based on input Transaction XML file all the artifacts & rules will be fired.
+As this is customer specific rules, artifacts; based on input Transaction XML file should follow predefined/standards structure as agreed with customer. Based on that all the artifacts & rules will be fired.
 
 ## Release Notes
-## Versions
+### Versions
 0.0.1 - Initial version
