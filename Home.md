@@ -16,7 +16,6 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#known-issues)
 * [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#limitations-and-potential-enhancements)
 * [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#release-notes)
-* Versions
 
 ## Introduction
 The automatic object, rule extension creates based on Transaction XML file which should follow some standard format of XML tree structure. As a result artifacts defined in input XML file based on that artifacts, violation will be shown in dashboard.
