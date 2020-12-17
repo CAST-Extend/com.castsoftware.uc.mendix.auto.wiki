@@ -1,5 +1,5 @@
 Welcome to the com.castsoftware.uc.mendix.auto wiki!
-
+****
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
 
 
@@ -61,21 +61,20 @@ Application Extension log : this log is stored in LISA folder.
 
 <br>
 
-Link : Parent child - Call link
+**Link : Parent child** 
 
 ![Call link](https://user-images.githubusercontent.com/17064023/92743028-cfcdaf80-f39d-11ea-81ef-10f160aaa93d.jpg)
 
-Engineering dashboard - Object browser
+**Engineering dashboard - Object browser**
 
 ![Object browser](https://user-images.githubusercontent.com/17064023/92743768-7619b500-f39e-11ea-8844-231538ea042d.jpg)
 
-
-Enlighten view:
+**Enlighten view:**
 
 ![Enlighten](https://user-images.githubusercontent.com/17064023/92745103-af9ef000-f39f-11ea-807f-f79794d4f9b6.jpg)
 
 
-Custom Rules
+**Custom Rules**
 
 ![Custom Rules](https://user-images.githubusercontent.com/17064023/92745995-787d0e80-f3a0-11ea-999a-aadc9b97e311.jpeg)
 
