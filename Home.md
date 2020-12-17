@@ -4,13 +4,13 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 
 #  Table of Content
-* Introduction
-* In what situation should you install this extension?
-* CAST AIP versions compatibility
-* Supported DBMS servers
-* Configuration instructions
-* Download, installation and configuration instructions
-* Analysis processing
+* [Introduction](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#introduction)
+* [In what situation should you install this extension](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#in-what-situation-should-you-install-this-extension)
+* [CAST AIP versions compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#aip-console-compatibility)
+* [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#supported-dbms-servers)
+* [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#download-installation-and-configuration-instructions)
+* [Download, installation and configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#download-installation-and-configuration-instructions)
+* [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#analysis-processing)
 * Checks to be performed upon analysis
 * What results can you expect?
 * Known issues
