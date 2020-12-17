@@ -15,7 +15,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [What results can you expect](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#what-results-can-you-expect)?
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#known-issues)
 * [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#limitations-and-potential-enhancements)
-* Release Notes
+* [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#release-notes)
 * Versions
 
 ## Introduction
@@ -89,5 +89,5 @@ None
 As this is customer specific rules, artifacts; based on input Transaction XML file should follow predefined/standards structure as agreed with customer. Based on that all the artifacts & rules will be fired.
 
 ## Release Notes
-### Versions
+#### Versions
 0.0.1 - Initial version
