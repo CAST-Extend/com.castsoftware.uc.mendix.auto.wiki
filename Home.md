@@ -11,8 +11,8 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#download-installation-and-configuration-instructions)
 * [Download, installation and configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#download-installation-and-configuration-instructions)
 * [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#analysis-processing)
-* Checks to be performed upon analysis
-* What results can you expect?
+* [Checks to be performed upon analysis](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#checks-to-be-performed-upon-analysis)
+* [What results can you expect](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#what-results-can-you-expect)?
 * Known issues
 * Limitations and potential enhancements
 * Release Notes
