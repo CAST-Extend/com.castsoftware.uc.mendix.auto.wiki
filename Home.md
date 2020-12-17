@@ -13,8 +13,8 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#analysis-processing)
 * [Checks to be performed upon analysis](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#checks-to-be-performed-upon-analysis)
 * [What results can you expect](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#what-results-can-you-expect)?
-* Known issues
-* Limitations and potential enhancements
+* [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#known-issues)
+* [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.mendix.auto/wiki#limitations-and-potential-enhancements)
 * Release Notes
 * Versions
 
