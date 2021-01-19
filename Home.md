@@ -39,7 +39,7 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
 ## Download, installation and configuration instructions
 Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. 
-Create Analysis unit. As per operation instrructions
+Create Analysis unit. As per operation instructions.
 
 ## Operation instructions
 <u>Create Analysis Unit through AIP Console (Most recommended approach)</u><br>
